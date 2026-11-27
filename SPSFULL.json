@@ -1,0 +1,556 @@
+{
+  "custom_ui_enable": true,
+  "custom_ui": [
+    {
+      "item": "home_operation_color",
+      "value": "#E63478",
+      "enable": true
+    },
+    {
+      "item": "home_amount_color",
+      "value": "#33383E",
+      "enable": true
+    },
+    {
+      "item": "home_center_buys_color",
+      "value": "#FA8332",
+      "enable": true
+    },
+    {
+      "item": "home_coin_color",
+      "value": "#633F99",
+      "enable": true
+    },
+    {
+      "item": "home_keyboard_container_color",
+      "value": "#E63478",
+      "enable": true
+    },
+    {
+      "item": "home_keyboard_number_color",
+      "value": "#FFFFFF",
+      "enable": true
+    },
+    {
+      "item": "home_nav_icon_enable_color",
+      "value": "#E63478",
+      "enable": true
+    },
+    {
+      "item": "global_card_selected_background_color",
+      "value": "#FA8332",
+      "enable": true
+    },
+    {
+      "item": "home_nav_icon_disable_color",
+      "value": "#AAAAAA",
+      "enable": true
+    },
+    {
+      "item": "home_nav_background_color",
+      "value": "#FFFFFF",
+      "enable": true
+    },
+    {
+      "item": "home_nav_icon_text_color",
+      "value": "#33383E",
+      "enable": true
+    },
+    {
+      "item": "home_sub_menu_text_color",
+      "value": "#E63478",
+      "enable": true
+    },
+    {
+      "item": "home_sub_menu_icon_color",
+      "value": "#E63478",
+      "enable": true
+    },
+    {
+      "item": "toolbar_background_color",
+      "value": "#FFFFFF",
+      "enable": true
+    },
+    {
+      "item": "toolbar_ic_back_color",
+      "value": "#33383E",
+      "enable": true
+    },
+    {
+      "item": "merchant_title_text_color",
+      "value": "#33383E",
+      "enable": true
+    },
+    {
+      "item": "global_primary_text_color",
+      "value": "#33383E",
+      "enable": true
+    },
+    {
+      "item": "global_item_background_color",
+      "value": "#FA8332",
+      "enable": true
+    },
+    {
+      "item": "global_item_selected_background_color",
+      "value": "#FFCB3D",
+      "enable": true
+    },
+    {
+      "item": "global_primary_button_text_color",
+      "value": "#FFFFFF",
+      "enable": true
+    },
+    {
+      "item": "global_primary_button_background_color",
+      "value": "#FA8332",
+      "enable": true
+    },
+    {
+      "item": "global_icon_primary_color",
+      "value": "#FFFFFF",
+      "enable": true
+    },
+    {
+      "item": "global_icon_primary_background_color",
+      "value": "#D62E0F",
+      "enable": true
+    },
+    {
+      "item": "signature_title_text_color",
+      "value": "#FFFFFF",
+      "enable": true
+    },
+    {
+      "item": "signature_container_background_color",
+      "value": "#9E9E9E",
+      "enable": true
+    },
+    {
+      "item": "summary_item_title_payment_m_text_color",
+      "value": "#0D0D0D",
+      "enable": true
+    },
+    {
+      "item": "summary_item_tip_background_color",
+      "value": "#FFFFFF",
+      "enable": true
+    },
+    {
+      "item": "summary_item_selected_tip_background_color",
+      "value": "#FA8332",
+      "enable": true
+    },
+    {
+      "item": "summary_item_disable_tip_background_color",
+      "value": "#FFFFFF",
+      "enable": true
+    },
+    {
+      "item": "global_disabled_button_text_color",
+      "value": "#AAAAAA",
+      "enable": true
+    },
+    {
+      "item": "global_disabled_button_background_color",
+      "value": "#c8c8c8",
+      "enable": true
+    },
+    {
+      "item": "global_tertiary_text_color",
+      "value": "#33383E",
+      "enable": true
+    },
+    {
+      "item": "global_selected_tertiary_text_color",
+      "value": "#FFFFFF",
+      "enable": true
+    },
+    {
+      "item": "global_disable_tertiary_text_color",
+      "value": "#C0C0C0",
+      "enable": true
+    },
+    {
+      "item": "global_secondary_text_color",
+      "value": "#FA8332",
+      "enable": true
+    },
+    {
+      "item": "global_disable_secondary_text_color",
+      "value": "#C0C0C0",
+      "enable": true
+    },
+    {
+      "item": "global_selected_secondary_text_color",
+      "value": "#FFFFFF",
+      "enable": true
+    },
+    {
+      "item": "total_summary_icon_print_color",
+      "value": "#D62E0F",
+      "enable": true
+    },
+    {
+      "item": "global_printer_button_icon_text_color",
+      "value": "#FFFFFF",
+      "enable": true
+    },
+    {
+      "item": "global_printer_button_background_color",
+      "value": "#FA8332",
+      "enable": true
+    },
+    {
+      "item": "global_cancel_button_icon_text_color",
+      "value": "#FFFFFF",
+      "enable": true
+    },
+    {
+      "item": "global_cancel_button_background_color",
+      "value": "#EB001B",
+      "enable": true
+    },
+    {
+      "item": "global_checkout_button_icon_text_color",
+      "value": "#FFFFFF",
+      "enable": true
+    },
+    {
+      "item": "global_checkout_button_background_color",
+      "value": "#FA8332",
+      "enable": true
+    },
+    {
+      "item": "global_reauthorization_button_icon_text_color",
+      "value": "#FFFFFF",
+      "enable": true
+    },
+    {
+      "item": "global_reauthorization_button_background_color",
+      "value": "#633F99",
+      "enable": true
+    },
+    {
+      "item": "global_input_primary_text_color",
+      "value": "#33383E",
+      "enable": true
+    },
+    {
+      "item": "filter_secondary_text_color",
+      "value": "#33383E",
+      "enable": true
+    },
+    {
+      "item": "global_secondary_button_text_color",
+      "value": "#FFFFFF",
+      "enable": true
+    },
+    {
+      "item": "global_secondary_button_background_color",
+      "value": "#FA8332",
+      "enable": true
+    },
+    {
+      "item": "global_tertiary_button_text_color",
+      "value": "#FFFFFF",
+      "enable": true
+    },
+    {
+      "item": "global_tertiary_button_background_color",
+      "value": "#F2493F",
+      "enable": true
+    },
+    {
+      "item": "global_fourth_button_background_color",
+      "value": "#FA8332",
+      "enable": true
+    }
+  ],
+  "custom_images_enable": true,
+  "custom_images": [
+    {
+      "item": "image_toolbar_name",
+      "value": "image_toolbar",
+      "url": "",
+      "enable": true
+    },
+    {
+      "item": "image_ticket_stripe",
+      "value": "image_stripe",
+      "url": "",
+      "enable": false
+    },
+    {
+      "item": "image_watermark",
+      "value": "image_watermark",
+      "url": "",
+      "enable": false
+    },
+    {
+         "item":"image_advertising",
+         "value":"image_ad",
+         "url":"",
+         "enable":true
+    }
+  ],
+  "custom_animations_enable": true,
+  "custom_animations": [
+    {
+      "item": "animation_dx8000",
+      "value": "",
+      "url_report": "",
+      "url_insert": "",
+      "url_remove": "",
+      "url_loader": "https://tpv-parameters.sp.smartpayment.com.mx/lt/SPSv2_Loader.json",
+      "url_idle": "",
+      "url_denied": "",
+      "url_approve": "",
+      "enable": true
+    },
+   {
+      "item": "animation_dx4000",
+      "value": "",
+      "url_report": "",
+      "url_insert": "",
+      "url_remove": "",
+      "url_loader": "https://tpv-parameters.sp.smartpayment.com.mx/lt/SPSv2_Loader.json",
+      "url_idle": "",
+      "url_denied": "",
+      "url_approve": "",
+      "enable": true
+    },
+    {
+      "item": "animation_ex6000",
+      "value": "",
+      "url_report": "",
+      "url_insert": "",
+      "url_remove": "",
+      "url_loader": "https://tpv-parameters.sp.smartpayment.com.mx/lt/SPSv2_Loader.json",
+      "url_idle": "",
+      "url_denied": "",
+      "url_approve": "",
+      "enable": true
+    },
+    {
+      "item": "animation_ex8000",
+      "value": "",
+      "url_report": "",
+      "url_insert": "",
+      "url_remove": "",
+      "url_loader": "https://tpv-parameters.sp.smartpayment.com.mx/lt/SPSv2_Loader.json",
+      "url_idle": "",
+      "url_denied": "",
+      "url_approve": "",
+      "enable": true
+    },
+    {
+      "item": "animation_s1u2",
+      "value": "",
+      "url_report": "",
+      "url_insert": "",
+      "url_remove": "",
+      "url_loader": "https://tpv-parameters.sp.smartpayment.com.mx/lt/SPSv2_Loader.json",
+      "url_idle": "",
+      "url_denied": "",
+      "url_approve": "",
+      "enable": true
+    },
+    {
+      "item": "animation_s1u2_m4",
+      "value": "",
+      "url_report": "",
+      "url_insert": "",
+      "url_remove": "",
+      "url_loader": "https://tpv-parameters.sp.smartpayment.com.mx/lt/SPSv2_Loader.json",
+      "url_idle": "",
+      "url_denied": "",
+      "url_approve": "",
+      "enable": true
+    },
+    {
+      "item": "animation_s2l",
+      "value": "",
+      "url_report": "",
+      "url_insert": "",
+      "url_remove": "",
+      "url_loader": "https://tpv-parameters.sp.smartpayment.com.mx/lt/SPSv2_Loader.json",
+      "url_idle": "",
+      "url_denied": "",
+      "url_approve": "",
+      "url_advertising":"",
+      "enable": true
+    },
+    {
+      "item": "animation_s1e4_pro",
+      "value": "",
+      "url_report": "",
+      "url_insert": "",
+      "url_remove": "",
+      "url_loader": "https://tpv-parameters.sp.smartpayment.com.mx/lt/SPSv2_Loader.json",
+      "url_idle": "",
+      "url_denied": "",
+      "url_approve": "",
+      "enable": true
+    },
+    {
+      "item": "animation_s1p2",
+      "value": "",
+      "url_report": "",
+      "url_insert": "",
+      "url_remove": "",
+      "url_loader": "https://tpv-parameters.sp.smartpayment.com.mx/lt/SPSv2_Loader.json",
+      "url_idle": "",
+      "url_denied": "",
+      "url_approve": "",
+      "enable": true
+    },
+    {
+      "item": "animation_s1mini2",
+      "value": "",
+      "url_report": "",
+      "url_insert": "",
+      "url_remove": "",
+      "url_loader": "https://tpv-parameters.sp.smartpayment.com.mx/lt/SPSv2_Loader.json",
+      "url_idle": "",
+      "url_denied": "",
+      "url_approve": "",
+      "enable": true
+    },
+    {
+      "item": "animation_s1f4",
+      "value": "",
+      "url_report": "",
+      "url_insert": "",
+      "url_remove": "",
+      "url_loader": "https://tpv-parameters.sp.smartpayment.com.mx/lt/SPSv2_Loader.json",
+      "url_idle": "",
+      "url_denied": "",
+      "url_approve": "",
+      "enable": true
+    },
+    {
+      "item": "animation_s1f4_pro",
+      "value": "",
+      "url_report": "",
+      "url_insert": "",
+      "url_remove": "",
+      "url_loader": "https://tpv-parameters.sp.smartpayment.com.mx/lt/SPSv2_Loader.json",
+      "url_idle": "",
+      "url_denied": "",
+      "url_approve": "",
+      "enable": true
+    }
+  ],
+  "custom_sound_enable": true,
+  "custom_sound": [
+    {
+      "item": "sound_s1u2",
+      "value": "",
+      "url_approve": "",
+      "url_init": "",
+      "url_remove": "",
+      "url_denied": "",
+      "enable": true
+    },
+    {
+      "item": "sound_s1u2_m4",
+      "value": "",
+      "url_approve": "",
+      "url_init": "",
+      "url_remove": "",
+      "url_denied": "",
+      "enable": true
+    },
+    {
+      "item": "sound_s2l",
+      "value": "",
+      "url_approve": "",
+      "url_init": "",
+      "url_remove": "",
+      "url_denied": "",
+      "enable": true
+    },
+    {
+      "item": "sound_s1f4",
+      "value": "",
+      "url_approve": "",
+      "url_init": "",
+      "url_remove": "",
+      "url_denied": "",
+      "enable": true
+    },
+    {
+      "item": "sound_s1p2",
+      "value": "",
+      "url_approve": "",
+      "url_init": "",
+      "url_remove": "",
+      "url_denied": "",
+      "enable": true
+    },
+    {
+      "item": "sound_e4_pro",
+      "value": "",
+      "url_approve": "",
+      "url_init": "",
+      "url_remove": "",
+      "url_denied": "",
+      "enable": true
+    },
+    {
+      "item": "sound_s1f4_pro",
+      "value": "",
+      "url_approve": "",
+      "url_init": "",
+      "url_remove": "",
+      "url_denied": "",
+      "enable": true
+    },
+    {
+      "item": "sound_s1mini2",
+      "value": "",
+      "url_approve": "",
+      "url_init": "",
+      "url_remove": "",
+      "url_denied": "",
+      "enable": true
+    },
+        {
+      "item": "sound_dx8000",
+      "value": "",
+      "url_approve": "",
+      "url_init": "",
+      "url_remove": "",
+      "url_denied": "",
+      "enable": true
+    },
+        {
+      "item": "sound_dx4000",
+      "value": "",
+      "url_approve": "",
+      "url_init": "",
+      "url_remove": "",
+      "url_denied": "",
+      "enable": true
+    },
+        {
+      "item": "sound_ex6000",
+      "value": "",
+      "url_approve": "",
+      "url_init": "",
+      "url_remove": "",
+      "url_denied": "",
+      "enable": true
+    },
+        {
+      "item": "sound_ex8000",
+      "value": "",
+      "url_approve": "",
+      "url_init": "",
+      "url_remove": "",
+      "url_denied": "",
+      "enable": true
+    }
+  ]
+}
