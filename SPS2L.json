@@ -377,8 +377,8 @@
       "url_loader": "https://tpv-parameters.sp.smartpayment.com.mx/lt/SPSv2_Loader.json",
       "url_idle": "https://raw.githubusercontent.com/Ceron0503/GENERIC-v3/refs/heads/main/Home%20Smart.json",
       "url_denied": "https://raw.githubusercontent.com/Ceron0503/SPSFULL/refs/heads/main/Deniedv2.json",
-      "url_approve": "https://raw.githubusercontent.com/Ceron0503/SPSFULL/refs/heads/main/Approvev2.json",
-      "url_advertising":"https://raw.githubusercontent.com/Ceron0503/SPSFULL/refs/heads/main/PLoco%20Transition.json",
+      "url_approve": "https://raw.githubusercontent.com/Ceron0503/SPSFULL/refs/heads/main/aprobada_smart_960x1200.json",
+      "url_advertising":"https://raw.githubusercontent.com/Ceron0503/SPSFULL/refs/heads/main/denegada_smart_gris_960x1200.json",
       "enable": true
     },
     {
