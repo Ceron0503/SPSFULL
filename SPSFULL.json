@@ -303,9 +303,9 @@
       "url_insert": "",
       "url_remove": "",
       "url_loader": "https://tpv-parameters.sp.smartpayment.com.mx/lt/SPSv2_Loader.json",
-      "url_idle": "",
-      "url_denied": "",
-      "url_approve": "",
+      "url_idle": "https://raw.githubusercontent.com/Ceron0503/GENERIC-v3/refs/heads/main/Home%20Smart.json",
+      "url_denied": "https://raw.githubusercontent.com/Ceron0503/SPSFULL/refs/heads/main/Deniedv2.json",
+      "url_approve": "https://raw.githubusercontent.com/Ceron0503/SPSFULL/refs/heads/main/Approvev2.json",
       "enable": true
     },
    {
@@ -315,8 +315,8 @@
       "url_insert": "",
       "url_remove": "",
       "url_loader": "https://tpv-parameters.sp.smartpayment.com.mx/lt/SPSv2_Loader.json",
-      "url_idle": "",
-      "url_denied": "",
+      "url_idle": "https://raw.githubusercontent.com/Ceron0503/GENERIC-v3/refs/heads/main/Home%20Smart.json",
+      "url_denied": "https://raw.githubusercontent.com/Ceron0503/SPSFULL/refs/heads/main/Deniedv2.json",
       "url_approve": "",
       "enable": true
     },
@@ -327,9 +327,9 @@
       "url_insert": "",
       "url_remove": "",
       "url_loader": "https://tpv-parameters.sp.smartpayment.com.mx/lt/SPSv2_Loader.json",
-      "url_idle": "",
-      "url_denied": "",
-      "url_approve": "",
+      "url_idle": "https://raw.githubusercontent.com/Ceron0503/GENERIC-v3/refs/heads/main/Home%20Smart.json",
+      "url_denied": "https://raw.githubusercontent.com/Ceron0503/SPSFULL/refs/heads/main/Deniedv2.json",
+      "url_approve": "https://raw.githubusercontent.com/Ceron0503/SPSFULL/refs/heads/main/Approvev2.json",
       "enable": true
     },
     {
@@ -339,9 +339,9 @@
       "url_insert": "",
       "url_remove": "",
       "url_loader": "https://tpv-parameters.sp.smartpayment.com.mx/lt/SPSv2_Loader.json",
-      "url_idle": "",
-      "url_denied": "",
-      "url_approve": "",
+      "url_idle": "https://raw.githubusercontent.com/Ceron0503/GENERIC-v3/refs/heads/main/Home%20Smart.json",
+      "url_denied": "https://raw.githubusercontent.com/Ceron0503/SPSFULL/refs/heads/main/Deniedv2.json",
+      "url_approve": "https://raw.githubusercontent.com/Ceron0503/SPSFULL/refs/heads/main/Approvev2.json",
       "enable": true
     },
     {
@@ -351,9 +351,9 @@
       "url_insert": "",
       "url_remove": "",
       "url_loader": "https://tpv-parameters.sp.smartpayment.com.mx/lt/SPSv2_Loader.json",
-      "url_idle": "",
-      "url_denied": "",
-      "url_approve": "",
+      "url_idle": "https://raw.githubusercontent.com/Ceron0503/GENERIC-v3/refs/heads/main/Home%20Smart.json",
+      "url_denied": "https://raw.githubusercontent.com/Ceron0503/SPSFULL/refs/heads/main/Deniedv2.json",
+      "url_approve": "https://raw.githubusercontent.com/Ceron0503/SPSFULL/refs/heads/main/Approvev2.json",
       "enable": true
     },
     {
@@ -363,9 +363,9 @@
       "url_insert": "",
       "url_remove": "",
       "url_loader": "https://tpv-parameters.sp.smartpayment.com.mx/lt/SPSv2_Loader.json",
-      "url_idle": "",
-      "url_denied": "",
-      "url_approve": "",
+      "url_idle": "https://raw.githubusercontent.com/Ceron0503/GENERIC-v3/refs/heads/main/Home%20Smart.json",
+      "url_denied": "https://raw.githubusercontent.com/Ceron0503/SPSFULL/refs/heads/main/Deniedv2.json",
+      "url_approve": "https://raw.githubusercontent.com/Ceron0503/SPSFULL/refs/heads/main/Approvev2.json",
       "enable": true
     },
     {
@@ -375,9 +375,9 @@
       "url_insert": "",
       "url_remove": "",
       "url_loader": "https://tpv-parameters.sp.smartpayment.com.mx/lt/SPSv2_Loader.json",
-      "url_idle": "",
-      "url_denied": "",
-      "url_approve": "",
+      "url_idle": "https://raw.githubusercontent.com/Ceron0503/GENERIC-v3/refs/heads/main/Home%20Smart.json",
+      "url_denied": "https://raw.githubusercontent.com/Ceron0503/SPSFULL/refs/heads/main/Deniedv2.json",
+      "url_approve": "https://raw.githubusercontent.com/Ceron0503/SPSFULL/refs/heads/main/Approvev2.json",
       "url_advertising":"",
       "enable": true
     },
@@ -388,9 +388,9 @@
       "url_insert": "",
       "url_remove": "",
       "url_loader": "https://tpv-parameters.sp.smartpayment.com.mx/lt/SPSv2_Loader.json",
-      "url_idle": "",
-      "url_denied": "",
-      "url_approve": "",
+      "url_idle": "https://raw.githubusercontent.com/Ceron0503/GENERIC-v3/refs/heads/main/Home%20Smart.json",
+      "url_denied": "https://raw.githubusercontent.com/Ceron0503/SPSFULL/refs/heads/main/Deniedv2.json",
+      "url_approve": "https://raw.githubusercontent.com/Ceron0503/SPSFULL/refs/heads/main/Approvev2.json",
       "enable": true
     },
     {
@@ -400,9 +400,9 @@
       "url_insert": "",
       "url_remove": "",
       "url_loader": "https://tpv-parameters.sp.smartpayment.com.mx/lt/SPSv2_Loader.json",
-      "url_idle": "",
-      "url_denied": "",
-      "url_approve": "",
+      "url_idle": "https://raw.githubusercontent.com/Ceron0503/GENERIC-v3/refs/heads/main/Home%20Smart.json",
+      "url_denied": "https://raw.githubusercontent.com/Ceron0503/SPSFULL/refs/heads/main/Deniedv2.json",
+      "url_approve": "https://raw.githubusercontent.com/Ceron0503/SPSFULL/refs/heads/main/Approvev2.json",
       "enable": true
     },
     {
@@ -412,9 +412,9 @@
       "url_insert": "",
       "url_remove": "",
       "url_loader": "https://tpv-parameters.sp.smartpayment.com.mx/lt/SPSv2_Loader.json",
-      "url_idle": "",
-      "url_denied": "",
-      "url_approve": "",
+      "url_idle": "https://raw.githubusercontent.com/Ceron0503/GENERIC-v3/refs/heads/main/Home%20Smart.json",
+      "url_denied": "https://raw.githubusercontent.com/Ceron0503/SPSFULL/refs/heads/main/Deniedv2.json",
+      "url_approve": "https://raw.githubusercontent.com/Ceron0503/SPSFULL/refs/heads/main/Approvev2.json",
       "enable": true
     },
     {
@@ -424,9 +424,9 @@
       "url_insert": "",
       "url_remove": "",
       "url_loader": "https://tpv-parameters.sp.smartpayment.com.mx/lt/SPSv2_Loader.json",
-      "url_idle": "",
-      "url_denied": "",
-      "url_approve": "",
+      "url_idle": "https://raw.githubusercontent.com/Ceron0503/GENERIC-v3/refs/heads/main/Home%20Smart.json",
+      "url_denied": "https://raw.githubusercontent.com/Ceron0503/SPSFULL/refs/heads/main/Deniedv2.json",
+      "url_approve": "https://raw.githubusercontent.com/Ceron0503/SPSFULL/refs/heads/main/Approvev2.json",
       "enable": true
     },
     {
@@ -436,9 +436,9 @@
       "url_insert": "",
       "url_remove": "",
       "url_loader": "https://tpv-parameters.sp.smartpayment.com.mx/lt/SPSv2_Loader.json",
-      "url_idle": "",
-      "url_denied": "",
-      "url_approve": "",
+      "url_idle": "https://raw.githubusercontent.com/Ceron0503/GENERIC-v3/refs/heads/main/Home%20Smart.json",
+      "url_denied": "https://raw.githubusercontent.com/Ceron0503/SPSFULL/refs/heads/main/Deniedv2.json",
+      "url_approve": "https://raw.githubusercontent.com/Ceron0503/SPSFULL/refs/heads/main/Approvev2.json",
       "enable": true
     }
   ],
