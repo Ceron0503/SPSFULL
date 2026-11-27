@@ -290,7 +290,7 @@
     {
          "item":"image_advertising",
          "value":"image_ad",
-         "url":"https://raw.githubusercontent.com/Ceron0503/L-F-Little-Caesars/refs/heads/main/Logo%20Little.png",
+         "url":"",
          "enable":true
     }
   ],
@@ -375,10 +375,10 @@
       "url_insert": "",
       "url_remove": "",
       "url_loader": "https://tpv-parameters.sp.smartpayment.com.mx/lt/SPSv2_Loader.json",
-      "url_idle": "https://tpv-parameters.sp.smartpayment.com.mx/lt/HomeSPS.json",
-      "url_denied": "https://tpv-parameters.sp.smartpayment.com.mx/lt/Deniedv2.json",
-      "url_approve": "https://tpv-parameters.sp.smartpayment.com.mx/lt/Approvev2.json",
-      "url_advertising":"",
+      "url_idle": "https://raw.githubusercontent.com/Ceron0503/GENERIC-v3/refs/heads/main/Home%20Smart.json",
+      "url_denied": "https://raw.githubusercontent.com/Ceron0503/SPSFULL/refs/heads/main/Deniedv2.json",
+      "url_approve": "https://raw.githubusercontent.com/Ceron0503/SPSFULL/refs/heads/main/Approvev2.json",
+      "url_advertising":"https://github.com/Ceron0503/SPSFULL/blob/main/PLoco%20Transition.json",
       "enable": true
     },
     {
