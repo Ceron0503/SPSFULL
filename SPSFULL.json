@@ -290,7 +290,7 @@
     {
          "item":"image_advertising",
          "value":"image_ad",
-         "url":"",
+         "url":"https://raw.githubusercontent.com/Ceron0503/SPSFULL/refs/heads/main/SPS%20Transition.json",
          "enable":true
     }
   ],
@@ -378,7 +378,7 @@
       "url_idle": "https://raw.githubusercontent.com/Ceron0503/GENERIC-v3/refs/heads/main/Home%20Smart.json",
       "url_denied": "https://raw.githubusercontent.com/Ceron0503/SPSFULL/refs/heads/main/Deniedv2.json",
       "url_approve": "https://raw.githubusercontent.com/Ceron0503/SPSFULL/refs/heads/main/Approvev2.json",
-      "url_advertising":"",
+      "url_advertising":"https://raw.githubusercontent.com/Ceron0503/SPSFULL/refs/heads/main/SPS%20Transition.json",
       "enable": true
     },
     {
